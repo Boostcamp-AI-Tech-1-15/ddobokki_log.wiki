@@ -10,5 +10,5 @@
 - [최대우도법(MLE)](https://angeloyeo.github.io/2020/07/17/MLE.html)
 
 ## 10강 RNN 첫걸음
-[NN backprop](https://www.youtube.com/watch?v=fhrORKjjU7w&list=PL1H8jIvbSo1q6PIzsWQeCLinUj_oPkLjc&index=25)
-[RNN backprop](https://www.youtube.com/watch?v=4jgHzgxBnGY&list=PL1H8jIvbSo1q6PIzsWQeCLinUj_oPkLjc&index=15)
+- [NN backprop](https://www.youtube.com/watch?v=fhrORKjjU7w&list=PL1H8jIvbSo1q6PIzsWQeCLinUj_oPkLjc&index=25)
+- [RNN backprop](https://www.youtube.com/watch?v=4jgHzgxBnGY&list=PL1H8jIvbSo1q6PIzsWQeCLinUj_oPkLjc&index=15)
