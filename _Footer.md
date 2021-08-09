@@ -1,0 +1,1 @@
+[Wiki](https://github.com/Boostcamp-AI-Tech-1-15/ddobokki_log/wiki) |[회의록](https://github.com/Boostcamp-AI-Tech-1-15/ddobokki_log)|[알고리즘 스터디](https://github.com/Boostcamp-AI-Tech-1-15/algorithm_study)
