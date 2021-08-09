@@ -7,7 +7,7 @@
 #### 📗 강의 관련 자료
 - [AI Math](https://github.com/Boostcamp-AI-Tech-1-15/ddobokki_log/wiki/AI-Math)
 #### 📔 논문 자료
-- [논문]
+- [논문 Reading list](https://github.com/Boostcamp-AI-Tech-1-15/ddobokki_log/wiki/%EB%85%BC%EB%AC%B8-Reading-list)
 #### 📘 Pytorch
 - [Pytorch Baseline 모음](https://github.com/Boostcamp-AI-Tech-1-15/ddobokki_log/wiki/Pytorch-baseline-%EB%AA%A8%EC%9D%8C)
 
