@@ -51,8 +51,8 @@
 - 2) 커밋 내용 작성
 - 3) 브랜치(4))에 업로드
 - 4) 현재 브랜치 설정 확인 : main으로 되어있음
-- 5) `Fetch orgin` 눌러야지 깃허브에 올라감!!
-  - 만약에 웹 상에서 수정 후 수정된 내용을 다시 내 컴퓨터에 받아올 때에도 5) 버튼 누르면 됨
+- 5) `Fetch orgin` 눌러야지 깃허브에 올라감에 유의하세요!!
+  - 만약에 웹 상에서 수정 후 수정된 내용을 다시 내 컴퓨터에 받아올 때에도 5) 버튼 누르면 됩니다!
 
 <br><br>
 
@@ -61,15 +61,37 @@
 #### 1) 웹상, 혹은 Github Desktop에서 branch 생성
 ![image](https://user-images.githubusercontent.com/45448731/128687672-ad402c78-d3c2-4b07-9359-ca4549de6ce1.png)
 ![image](https://user-images.githubusercontent.com/45448731/128687984-18198cc6-49e7-4e87-a3c0-5e6e7c7e1ae9.png)
-- 자기 repository에 가서 branch를 생성합
-- github desktop에서 만들었을 때에는 `public branch`를 눌러야지 웹 상에 반영됨
+- 자기 repository에 가서 branch를 생성합니다
+- github desktop에서 만들었을 때에는 `public branch`를 눌러야지 웹 상에 반영됩니다!!
 <br>
 
 #### 2)
 ![image](https://user-images.githubusercontent.com/45448731/128688774-ec17b6cd-80b4-4e7e-8f55-c52d5f07c75b.png)
-- 올릴 branch를 선택하고 [개인 Repository에 commit](#개인-Repository에-commit) 단계에서 생성된 폴더 경로에 파일을 올림
-
-
+- 올릴 branch를 선택하고 [개인 Repository에 commit](#개인-Repository에-commit) 단계에서 생성된 폴더 경로에 파일을 올려주세요
+<br>
 
 #### 3)
+![image](https://user-images.githubusercontent.com/45448731/128689570-8c75e349-1e2a-4e5e-b2c9-5769498612e1.png)
+- 커밋할 브랜치로 설정되어 있는가 잘 확인하고! 올리시면 됩니다
+<br>
+
+#### 4)
+![image](https://user-images.githubusercontent.com/45448731/128689764-13017e6b-f385-40e8-8d79-02ba3a498e2e.png)
+- 올리셨다면 pr도 잊지 마세요ㅎㅎ
+
+<br><br>
+
+---
 ## Fork한 Repository에 commit
+#### 1)
+![image](https://user-images.githubusercontent.com/45448731/128689880-d9b79932-9326-489f-b4dd-d7e212b69d8a.png)
+- repository를 fork 한 다음에
+<br>
+
+#### 2)
+![image](https://user-images.githubusercontent.com/45448731/128690102-29f20f77-29fa-4bb3-aeb1-5e5aab0a7604.png)
+- [개인 Repository에 commit](#개인-Repository에-commit) 단계와 같이 fork하신 후 진행하시면 됩니다! 대신에 원본 repo 말고 방금 fork한 위치의 repository를 clone 해야합니다
+- 이후 과정은 [개인 Repository에 commit](#개인-Repository에-commit) 과 같이 하면 됩니다.
+
+#### 3)
+- pr 잊지 말아주세요!!
