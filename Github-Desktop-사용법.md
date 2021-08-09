@@ -1,5 +1,13 @@
 # Github Desktop 사용법
+> 이미지가 많아서 보기 힘들수도 있지만! 최대한 자세히 적어보았습니다 ㅎㅎ
+
 [다운로드 링크](https://desktop.github.com/)  
+
+---
+## 목차
+[개인 Repository에 commit](#개인-Repository에-commit)  
+[branch에 commit](#branch에-commit)  
+[Fork한 Repository에 commit](#Fork한-Repository에-commit)  
 
 ---
 ## 개인 Repository에 commit
