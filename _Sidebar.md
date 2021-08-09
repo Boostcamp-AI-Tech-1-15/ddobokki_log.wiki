@@ -8,7 +8,7 @@
 - [AI Math](https://github.com/Boostcamp-AI-Tech-1-15/ddobokki_log/wiki/AI-Math)
 #### 📔 논문 자료
 #### Pytorch
-- [Pytorch Baseline 모음]()
+- [Pytorch Baseline 모음](https://github.com/Boostcamp-AI-Tech-1-15/ddobokki_log/wiki/Pytorch-baseline-%EB%AA%A8%EC%9D%8C)
 - [논문]
 ## 👨‍🏫 Master Class
 - [[0805] 임성빈 교수님 마스터 클래스](https://github.com/Boostcamp-AI-Tech-1-15/ddobokki_log/wiki/%EC%9E%84%EC%84%B1%EB%B9%88%EA%B5%90%EC%88%98%EB%8B%98-%EB%A7%88%EC%8A%A4%ED%84%B0%ED%81%B4%EB%9E%98%EC%8A%A4-(210805))
