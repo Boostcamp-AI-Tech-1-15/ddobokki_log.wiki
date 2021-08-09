@@ -5,13 +5,15 @@
 
 ---
 ## 목차
-[개인 Repository에 commit](#개인-Repository에-commit)  
-[branch에 commit](#branch에-commit)  
-[Fork한 Repository에 commit](#Fork한-Repository에-commit)  
+- [개인 Repository에 commit](#개인-Repository에-commit)  
+  - [내 컴퓨터에 Repository Clone하기](#1-내-컴퓨터에-Repository-Clone하기)
+  - [파일 올리기](#2-파일-올리기)
+- [branch에 commit](#branch에-commit)  
+- [Fork한 Repository에 commit](#Fork한-Repository에-commit)  
 
 ---
 ## 개인 Repository에 commit
-### 1. 내 컴퓨터에 추가하기
+### 1. 내 컴퓨터에 Repository Clone하기
 #### 1)
 <img src="https://user-images.githubusercontent.com/45448731/128685562-8e63cd40-879a-4d5e-b9e0-505e5a5bb1b7.png" width="50%" height="50%">  
 
