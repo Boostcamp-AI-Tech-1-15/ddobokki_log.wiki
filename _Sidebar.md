@@ -1,3 +1,3 @@
-# 🏡 Home
-# :octocat: Github 사용법
+## 🏡 Home
+## :octocat: Github 사용법
 
