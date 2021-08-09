@@ -4,4 +4,5 @@
 - [코드 리뷰를 위한 깃 사용 메뉴얼(명령어)](https://github.com/Boostcamp-AI-Tech-1-15/ddobokki_log/wiki/%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0%EB%A5%BC-%EC%9C%84%ED%95%9C-%EA%B9%83-%EC%82%AC%EC%9A%A9-%EB%A7%A4%EB%89%B4%EC%96%BC)
 ## 📚 학습 자료 공유
 ## 👨‍🏫 Master Class
+- [[0805] 임성빈 교수님 마스터 클래스](https://github.com/Boostcamp-AI-Tech-1-15/ddobokki_log/wiki/%EC%9E%84%EC%84%B1%EB%B9%88%EA%B5%90%EC%88%98%EB%8B%98-%EB%A7%88%EC%8A%A4%ED%84%B0%ED%81%B4%EB%9E%98%EC%8A%A4-(210805))
 
