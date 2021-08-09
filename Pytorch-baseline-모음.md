@@ -1,1 +1,3 @@
-## baseline
+- [모두를 위한 딥러닝 2](https://github.com/deeplearningzerotoall/PyTorch)
+- [Pytorch 공식 튜토리얼](https://pytorch.org/tutorials/)
+- [네이버 AI Lab분이 올리신..](https://github.com/yunjey/pytorch-tutorial)
