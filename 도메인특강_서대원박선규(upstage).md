@@ -4,11 +4,11 @@
 
 ## Level 2, 3 커리큘럼 및 경진대회 소개
 
-![image-20210810153656514](도메인특강_서대원박선규(upstage)/image-20210810153656514.png)
+<img width="883" alt="image-20210810153656514" src="https://user-images.githubusercontent.com/49181231/128840098-22074172-5254-4a42-ae7d-b268e54a3a21.png">
 
 도메인 선택 이후에, 심화 이론 수강 후 심화프로젝트(대회) 시작.
 
-![image-20210810153734261](도메인특강_서대원박선규(upstage)/image-20210810153734261.png)
+<img width="898" alt="image-20210810153734261" src="https://user-images.githubusercontent.com/49181231/128840103-5a9d4d6c-737a-4886-962a-2fc305a955c0.png">
 
 대회 참가 후 도메인에 맞는 데이터 제작강의까지 있음. 최적화와 Product Serving은 공통.
 
@@ -16,13 +16,13 @@
 
 ## NLP
 
-![image-20210810153806824](도메인특강_서대원박선규(upstage)/image-20210810153806824.png)
+<img width="873" alt="image-20210810153806824" src="https://user-images.githubusercontent.com/49181231/128840106-3ca39934-cd2c-4075-8954-4f907b625c1a.png">
 
 주재걸 교수님, 김성현 교수님 강의 준비되어 있음.
 
 - 챗봇
 
-![image-20210810153847864](도메인특강_서대원박선규(upstage)/image-20210810153847864.png)
+<img width="880" alt="image-20210810153847864" src="https://user-images.githubusercontent.com/49181231/128840108-5f03b60a-8c4b-4767-92c2-a47aeae01cf2.png">
 
 서민준 교수님 강의 준비되어 있음.
 
@@ -32,11 +32,12 @@
 
 ## CV
 
-![image-20210810153957245](도메인특강_서대원박선규(upstage)/image-20210810153957245.png)
+<img width="912" alt="image-20210810153957245" src="https://user-images.githubusercontent.com/49181231/128840110-2a5630db-b86e-4cd5-8fd4-d46cc482ebd8.png">
 
 - 객체인식
 
-![image-20210810154027803](도메인특강_서대원박선규(upstage)/image-20210810154027803.png)
+<img width="870" alt="image-20210810154027803" src="https://user-images.githubusercontent.com/49181231/128840112-6fc59e65-f95d-4870-969d-2b5c8e77511d.png">
+
 
 비전은 두 대회 모두 재활용 쓰레기 데이터셋을 사용함.
 
@@ -50,11 +51,11 @@
 
 흔히 볼 수 있는 컴퓨터비전 태스크에 대한 사진
 
-![image-20210810154314326](도메인특강_서대원박선규(upstage)/image-20210810154314326.png)
+<img width="788" alt="image-20210810154314326" src="https://user-images.githubusercontent.com/49181231/128840113-18ed9fa5-2a23-4ec1-b690-3b5f44ed1fe9.png">
 
 ### Taskonomy (CVPR 2018 Best Paper)
 
-![image-20210810154528914](도메인특강_서대원박선규(upstage)/image-20210810154528914.png)
+<img width="952" alt="image-20210810154528914" src="https://user-images.githubusercontent.com/49181231/128840114-9d8d14aa-6649-446e-9245-9c78d4186325.png">
 
 - 컴퓨터 비전에 관련된 26개의 태스크를 하나하나 정의하고, 한 태스크로의 모델을 학습시킨 후 전이학습에 대한 성능을 기준으로 두 태스크에 대한 관계(유사도)를 분석한 논문임.
 - 태스크에 대한 연관관계보다는 태스크가 이렇게 많았구나..라는 인사이트를 얻게 됨.
@@ -68,13 +69,13 @@
 
 OCR
 
-![image-20210810155113892](도메인특강_서대원박선규(upstage)/image-20210810155113892.png)
+<img width="835" alt="image-20210810155113892" src="https://user-images.githubusercontent.com/49181231/128840116-d60f109c-ae85-487e-a8bd-14a45c30daba.png">
 
 
 
 ViT
 
-![image-20210810155217782](도메인특강_서대원박선규(upstage)/image-20210810155217782.png)
+<img width="727" alt="image-20210810155217782" src="https://user-images.githubusercontent.com/49181231/128840119-32a9e1d7-e90a-4731-b9f9-7e64f39c1301.png">
 
 컴퓨터 비전의 대부분 태스크는 일반적으로 CNN을 기반으로 이루어지는데, 최근에는 Vision Transformer를 많이 사용한다. NLP에서의 Trnasformer는 데이터가 많아질 수록 성능이 높아지는데, 이미지 역시 데이터가 많아지니까 Vision Transformer의 퍼포먼스가 높아졌다. 그러나 아직은 CNN 기반 모델들이 서비스에 들어갈 확률이 높다.
 
@@ -82,7 +83,7 @@ ViT
 
 Alias-Free GAN
 
-![image-20210810155337630](도메인특강_서대원박선규(upstage)/image-20210810155337630.png)
+<img width="469" alt="image-20210810155337630" src="https://user-images.githubusercontent.com/49181231/128840122-d5b7e96c-2871-448c-9cf7-487a8bc5bf1d.png">
 
 ViT가 사람의 개입없이 데이터만으로 성능을 높여보자는 시도였다면, Alias-Free GAN은 몇 가지 아이디어만으로 원래의 GAN 문제를 해결하였다.
 
@@ -106,7 +107,7 @@ NLU(understanding), NLG(generation)에 대한 분야가 있다.
 
 ## Search
 
-![image-20210810155805725](도메인특강_서대원박선규(upstage)/image-20210810155805725.png)
+<img width="827" alt="image-20210810155805725" src="https://user-images.githubusercontent.com/49181231/128840125-7c1d53b5-80da-4917-abeb-a0c32bac6dae.png">
 
 구글 검색창에는 전통적인 TF-IDF 가 이용되는 것이 아니라 언어모델이 들어가서 찾으려는 정보가 없어도 비슷한 정보들이 검색된다.
 
@@ -126,7 +127,7 @@ NLU(understanding), NLG(generation)에 대한 분야가 있다.
 
 다양한 NLP Task를 깊게 들어가다보면 결국에는 아래의 태스크들로 압축될 수 있다.
 
-![image-20210810160107968](도메인특강_서대원박선규(upstage)/image-20210810160107968.png)
+<img width="846" alt="image-20210810160107968" src="https://user-images.githubusercontent.com/49181231/128840126-144164d3-f4b1-4dc8-a0c5-7c6365fff7af.png">
 
 다양한 태스크를은 결국에 분류로 귀결이 된다. (단어 분류, 문장 분류, MRC나 QNA등도 결국에는 분류이다.) 숫자로 결과가 나오는 것이 아니라면 기본적으로 분류 태스크임.
 
@@ -152,7 +153,7 @@ Voice Assistant를 학습시킬 때 음성데이터도 텍스트와 같이 학�
 
 ## ML Engineers Implement ML Systems
 
-![image-20210810160827099](도메인특강_서대원박선규(upstage)/image-20210810160827099.png)
+<img width="758" alt="image-20210810160827099" src="https://user-images.githubusercontent.com/49181231/128840128-64e7141b-4aa7-4dfd-b8d7-9aaa809cbb56.png">
 
 데이터를 크롤링하고 전처리 (데이터 버저닝 능력) 하며 모델 딴에서는 신경망 관련된 아키텍처의 이해가 필요하고, 이해를 바탕으로 새로운 논문이 나왔을 때 논문 수치를 재현하는 능력, 그리고 그 능력을 바탕으로 새로운 태스크에서 높은 성능을 내는 능력이 필요하다.
 
