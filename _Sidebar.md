@@ -32,6 +32,7 @@
   <summary><b>기타 정보 모음</b></summary>
 
   - [변수 이름 추천 사이트](https://www.curioustore.com/#!/)
+  - [AutoEncoder](https://www.youtube.com/watch?v=o_peo6U7IRM)
 
 </details>
 
