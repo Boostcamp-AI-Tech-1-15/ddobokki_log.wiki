@@ -33,7 +33,7 @@
 
   - [변수 이름 추천 사이트](https://www.curioustore.com/#!/)
   - [AutoEncoder](https://www.youtube.com/watch?v=o_peo6U7IRM)
-
+  - [서말 (깃허브 강좌)](https://seomal.com/map/1)
 </details>
 
 
@@ -41,4 +41,4 @@
 ## 👨‍🏫 Master Class
 - [[0805] 임성빈 교수님 마스터 클래스](https://github.com/Boostcamp-AI-Tech-1-15/ddobokki_log/wiki/%EC%9E%84%EC%84%B1%EB%B9%88%EA%B5%90%EC%88%98%EB%8B%98-%EB%A7%88%EC%8A%A4%ED%84%B0%ED%81%B4%EB%9E%98%EC%8A%A4-(210805))
 - [[0810] 도메인 특강 서대원, 박선규(upstage)](https://github.com/Boostcamp-AI-Tech-1-15/ddobokki_log/wiki/%EB%8F%84%EB%A9%94%EC%9D%B8%ED%8A%B9%EA%B0%95_%EC%84%9C%EB%8C%80%EC%9B%90%EB%B0%95%EC%84%A0%EA%B7%9C(upstage))
-- [[0810] 빛예닮 특강 - 논문읽는법](https://github.com/Boostcamp-AI-Tech-1-15/ddobokki_log/wiki/%5B0810%5D-%EB%B9%9B%EC%98%88%EB%8B%AE-%ED%8A%B9%EA%B0%95---%EB%85%BC%EB%AC%B8%EC%9D%BD%EB%8A%94%EB%B2%95)
+- [[0811] 빛예닮 특강 - 논문읽는법](https://github.com/Boostcamp-AI-Tech-1-15/ddobokki_log/wiki/%5B0810%5D-%EB%B9%9B%EC%98%88%EB%8B%AE-%ED%8A%B9%EA%B0%95---%EB%85%BC%EB%AC%B8%EC%9D%BD%EB%8A%94%EB%B2%95)
