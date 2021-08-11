@@ -29,6 +29,13 @@
 
 
 <details> 
+  <summary><b>Python</b></summary>
+
+- [vscode에서 `autopep8` 지정하는 방법](https://github.com/Boostcamp-AI-Tech-1-15/ddobokki_log/wiki/VSCode%EC%97%90%EC%84%9C-Python-Convention-%EC%A7%80%EC%A0%95%ED%95%98%EA%B8%B0)
+
+</details>
+
+<details> 
   <summary><b>기타 정보 모음</b></summary>
 
   - [변수 이름 추천 사이트](https://www.curioustore.com/#!/)
