@@ -9,6 +9,7 @@
   <summary><b>강의 관련 자료</b></summary>
 
 - [AI Math](https://github.com/Boostcamp-AI-Tech-1-15/ddobokki_log/wiki/AI-Math)
+- [DL Basic](https://github.com/Boostcamp-AI-Tech-1-15/ddobokki_log/wiki/DL-Basic)
 
 </details>
 
@@ -33,6 +34,7 @@
   - [변수 이름 추천 사이트](https://www.curioustore.com/#!/)
 
 </details>
+
 
 
 ## 👨‍🏫 Master Class
