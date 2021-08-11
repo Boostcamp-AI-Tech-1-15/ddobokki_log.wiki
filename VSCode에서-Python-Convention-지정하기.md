@@ -23,7 +23,7 @@
 위의 방법으로 되지 않는다면, vscode의 `settings.json` 파일 확인 후 아래 인자들이 작성되어있는지 확인, 되어있지 않다면 복붙하고 저장
 
 - `python.formatting.autopep8Path` 는 직접 확인하여 작성해야함.
-  - Mac(m1)의 경우 Conda 설치시 `/opt/homebrew/Caskroom/miniforge/base/bin/autopep8` 경로에 있음.
+  - ex) Mac(m1)의 경우 Conda 설치시 `/opt/homebrew/Caskroom/miniforge/base/bin/autopep8` 경로에 있음.
 
 ```
 "editor.formatOnSave": true,
