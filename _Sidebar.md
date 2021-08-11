@@ -31,7 +31,7 @@
 <details> 
   <summary><b>Python</b></summary>
 
-- [vscode에서 `autopep8` 지정하는 방법](https://github.com/Boostcamp-AI-Tech-1-15/ddobokki_log/wiki/VSCode%EC%97%90%EC%84%9C-Python-Convention-%EC%A7%80%EC%A0%95%ED%95%98%EA%B8%B0)
+- [VSCode에서 Python Convention 지정하기](https://github.com/Boostcamp-AI-Tech-1-15/ddobokki_log/wiki/VSCode%EC%97%90%EC%84%9C-Python-Convention-%EC%A7%80%EC%A0%95%ED%95%98%EA%B8%B0)
 
 </details>
 
