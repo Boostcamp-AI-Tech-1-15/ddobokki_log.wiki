@@ -43,4 +43,4 @@
 settings.json에 위의 코드를 추가하거나 
 
 ![image](https://user-images.githubusercontent.com/49181231/129012777-78ab0ea1-c8e1-40cd-8a9f-adfe0c3eb336.png)
-settings 탭에서 autopep8args 를 검색하시고 `Add item` 버튼에 `--ignore=E402` 를 추가하시면 됩니다.
+settings 탭에서 autopep8args 를 검색하시고 `Add item` 버튼을 누른 뒤에 `--ignore=E402` 를 추가하시면 됩니다.
