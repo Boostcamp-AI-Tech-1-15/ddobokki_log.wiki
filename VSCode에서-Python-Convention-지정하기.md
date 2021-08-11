@@ -2,13 +2,13 @@
 
 1. vscode에 [python extention](https://marketplace.visualstudio.com/items?itemName=ms-python.python) 설치하기
 
-2. 가상환경에 `autopep8` 패키지 설치
+2. 가상환경 혹은 local에 `autopep8` 패키지 설치
 
    - `conda install autopep8` (anaconda)
 
    - `pip install autopep8` (pip)
 
-3. 가상환경에 `pylint` 패키지 설치
+3. 가상환경 혹은 local에 `pylint` 패키지 설치
 
    - `conda install pylint` (anaconda)
 
