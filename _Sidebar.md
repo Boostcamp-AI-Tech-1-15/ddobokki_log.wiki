@@ -32,6 +32,7 @@
   <summary><b>Python</b></summary>
 
 - [VSCode에서 Python Convention 지정](https://github.com/Boostcamp-AI-Tech-1-15/ddobokki_log/wiki/VSCode%EC%97%90%EC%84%9C-Python-Convention-%EC%A7%80%EC%A0%95%ED%95%98%EA%B8%B0)
+- [Python Styleguide(Google)](https://google.github.io/styleguide/pyguide.html)
 
 </details>
 
@@ -39,8 +40,9 @@
   <summary><b>기타 정보 모음</b></summary>
 
   - [변수 이름 추천 사이트](https://www.curioustore.com/#!/)
-  - [AutoEncoder](https://www.youtube.com/watch?v=o_peo6U7IRM)
   - [서말 (깃허브 강좌)](https://seomal.com/map/1)
+  - [딥러닝 기초 수학 강의](https://www.youtube.com/watch?v=uwt2Oh0S21E&list=PLKs7xpqpX1bd-UDMAe_vl2vZFQ05bzizQ&index=2)
+  - [선형대수 강의](https://www.youtube.com/playlist?list=PLSN_PltQeOyjDGSghAf92VhdMBeaLZWR3)
 </details>
 
 
