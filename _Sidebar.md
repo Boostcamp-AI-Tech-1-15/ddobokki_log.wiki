@@ -21,18 +21,22 @@
 </details>
 
 <details> 
-  <summary><b>Pytorch</b></summary>
+  <summary><b>Python & Pytorch</b></summary>
 
 - [Pytorch Baseline 모음](https://github.com/Boostcamp-AI-Tech-1-15/ddobokki_log/wiki/Pytorch-baseline-%EB%AA%A8%EC%9D%8C)
+- [VSCode에서 Python Convention 지정](https://github.com/Boostcamp-AI-Tech-1-15/ddobokki_log/wiki/VSCode%EC%97%90%EC%84%9C-Python-Convention-%EC%A7%80%EC%A0%95%ED%95%98%EA%B8%B0)
+- [Python Styleguide (Google)](https://google.github.io/styleguide/pyguide.html)
 
 </details>
 
 
 <details> 
-  <summary><b>Python</b></summary>
+  <summary><b>면접 관련 자료</b></summary>
 
-- [VSCode에서 Python Convention 지정](https://github.com/Boostcamp-AI-Tech-1-15/ddobokki_log/wiki/VSCode%EC%97%90%EC%84%9C-Python-Convention-%EC%A7%80%EC%A0%95%ED%95%98%EA%B8%B0)
-- [Python Styleguide(Google)](https://google.github.io/styleguide/pyguide.html)
+  - [1](https://github.com/zzsza/Datascience-Interview-Questions)
+  - [2](https://github.com/boostcamp-ai-tech-4/ai-tech-interview)
+
+
 
 </details>
 
