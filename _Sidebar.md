@@ -55,3 +55,4 @@
 - [[0805] 임성빈 교수님 마스터 클래스](https://github.com/Boostcamp-AI-Tech-1-15/ddobokki_log/wiki/%EC%9E%84%EC%84%B1%EB%B9%88%EA%B5%90%EC%88%98%EB%8B%98-%EB%A7%88%EC%8A%A4%ED%84%B0%ED%81%B4%EB%9E%98%EC%8A%A4-(210805))
 - [[0810] 도메인 특강 서대원, 박선규(upstage)](https://github.com/Boostcamp-AI-Tech-1-15/ddobokki_log/wiki/%EB%8F%84%EB%A9%94%EC%9D%B8%ED%8A%B9%EA%B0%95_%EC%84%9C%EB%8C%80%EC%9B%90%EB%B0%95%EC%84%A0%EA%B7%9C(upstage))
 - [[0811] 빛예닮 특강 - 논문읽는법](https://github.com/Boostcamp-AI-Tech-1-15/ddobokki_log/wiki/%5B0811%5D-%EB%B9%9B%EC%98%88%EB%8B%AE-%ED%8A%B9%EA%B0%95---%EB%85%BC%EB%AC%B8%EC%9D%BD%EB%8A%94%EB%B2%95)
+- [[0817] 라이엇게임즈 유석문 CTO 특강 - 프로그래머로 산다는 것](https://github.com/Boostcamp-AI-Tech-1-15/ddobokki_log/wiki/%5B0817%5D-%EB%9D%BC%EC%9D%B4%EC%97%87%EA%B2%8C%EC%9E%84%EC%A6%88-%EC%9C%A0%EC%84%9D%EB%AC%B8-CTO-%ED%8A%B9%EA%B0%95---%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EB%A1%9C-%EC%82%B0%EB%8B%A4%EB%8A%94-%EA%B2%83)
