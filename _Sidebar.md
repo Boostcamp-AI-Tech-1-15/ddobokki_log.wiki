@@ -3,6 +3,7 @@
 ## :octocat: Github 사용법
 - [코드 리뷰를 위한 깃 사용 메뉴얼](https://github.com/Boostcamp-AI-Tech-1-15/ddobokki_log/wiki/%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0%EB%A5%BC-%EC%9C%84%ED%95%9C-%EA%B9%83-%EC%82%AC%EC%9A%A9-%EB%A7%A4%EB%89%B4%EC%96%BC)
 - [깃허브 Desktop 사용법](https://github.com/Boostcamp-AI-Tech-1-15/ddobokki_log/wiki/Github-Desktop-%EC%82%AC%EC%9A%A9%EB%B2%95)
+- [Paper Review를 위한 깃허브 페이지 관리하기](https://github.com/Boostcamp-AI-Tech-1-15/ddobokki_log/wiki/Paper-Review-%EA%B9%83%ED%97%88%EB%B8%8C-%ED%8E%98%EC%9D%B4%EC%A7%80-%EA%B4%80%EB%A6%AC%ED%95%98%EA%B8%B0)
 ## 📚 학습 자료 공유
 
 <details> 
