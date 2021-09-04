@@ -18,7 +18,7 @@
   <summary><b>논문 자료</b></summary>
 
 - [논문 Reading list](https://github.com/Boostcamp-AI-Tech-1-15/ddobokki_log/wiki/%EB%85%BC%EB%AC%B8-Reading-list)
-
+- [CV 논문](https://github.com/Boostcamp-AI-Tech-1-15/ddobokki_log/wiki/cv%EB%85%BC%EB%AC%B8)
 </details>
 
 <details> 
